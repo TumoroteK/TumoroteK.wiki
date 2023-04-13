@@ -184,7 +184,7 @@ If you are using a build tool according to Maven's folder structure, then if you
 **Logger context**:  Every single logger is attached to a LoggerContext which is responsible for manufacturing loggers as well as arranging them in a tree like hierarchy. 
 **root logger**: resides at the top of the logger hierarchy. get be retrive by its name `Logger rootLogger = LoggerFactory.getLogger(org.slf4j.Logger.ROOT_LOGGER_NAME);`
 
-# TroubouleShoot
+# Notes
 + with java 8 you can not go further than logback-classic 1.3.6
 + when trying to use logback-classic 1.3.6 in some projects is was o.k, in others there was a problem with the slf4j API, it didn't recognise logback. if this happen use 1.2.3
 + for logback.xml to be recognised it need to be inside a recognised resources folder. When working with Maven put it inside the resources folder that belongs to the package that generate the WAR 
